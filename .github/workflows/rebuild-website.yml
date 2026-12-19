@@ -1,0 +1,31 @@
+# Every push to main rebuilds the website, which builds its gallery from this repo. The secret
+# WEBSITE_DEPLOY_HOOK is the website Worker's Workers Builds deploy hook (a URL whose id is its
+# credential); without it this job fails, and the website keeps the gallery it has.
+name: Rebuild the website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: rebuild-website
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Call the website's deploy hook
+        env:
+          DEPLOY_HOOK: ${{ secrets.WEBSITE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "::error::The WEBSITE_DEPLOY_HOOK secret is not set, so the website was not rebuilt."
+            exit 1
+          fi
+          curl --fail --silent --show-error --retry 3 --retry-all-errors -X POST "$DEPLOY_HOOK" > /dev/null
+          echo "The website is rebuilding from $GITHUB_SHA."

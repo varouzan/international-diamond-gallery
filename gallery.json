@@ -1,0 +1,386 @@
+{
+  "pieces": [
+    {
+      "id": "princess",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "Twisted princess-cut halo ring",
+        "el": "Στριφτό δαχτυλίδι halo με διαμάντι κοπής princess"
+      },
+      "shape": "880 / 1100",
+      "photos": [
+        {
+          "file": "photos/princess-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pear-studs",
+      "kinds": [
+        "Earrings"
+      ],
+      "caption": {
+        "en": "Pear-shaped diamond studs",
+        "el": "Σκουλαρίκια με διαμάντια κοπής pear"
+      },
+      "shape": "4 / 5",
+      "photos": [
+        {
+          "file": "photos/pear-studs-1.jpg",
+          "crop": "50% 40%"
+        },
+        {
+          "file": "photos/pear-studs-2.jpg"
+        },
+        {
+          "file": "photos/pear-studs-3.jpg",
+          "crop": "50% 62%"
+        }
+      ]
+    },
+    {
+      "id": "riviere",
+      "kinds": [
+        "Necklaces"
+      ],
+      "caption": {
+        "en": "Diamond rivière necklace",
+        "el": "Κολιέ ριβιέρα με διαμάντια"
+      },
+      "shape": "6 / 5",
+      "photos": [
+        {
+          "file": "photos/riviere-1.jpg"
+        },
+        {
+          "file": "photos/riviere-2.jpg"
+        },
+        {
+          "file": "photos/riviere-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "emerald-solitaire",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "Emerald-cut solitaire, 0.50 ct D/VS2",
+        "el": "Μονόπετρο με διαμάντι κοπής emerald, 0,50 ct D/VS2"
+      },
+      "shape": "880 / 1100",
+      "photos": [
+        {
+          "file": "photos/emerald-solitaire-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cluster-earrings",
+      "kinds": [
+        "Earrings"
+      ],
+      "caption": {
+        "en": "Diamond cluster earrings",
+        "el": "Σκουλαρίκια cluster με διαμάντια"
+      },
+      "shape": "6 / 5",
+      "photos": [
+        {
+          "file": "photos/cluster-earrings-1.jpg"
+        },
+        {
+          "file": "photos/cluster-earrings-2.jpg"
+        },
+        {
+          "file": "photos/cluster-earrings-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "round-tennis",
+      "kinds": [
+        "Necklaces"
+      ],
+      "caption": {
+        "en": "Round diamond tennis necklace",
+        "el": "Κολιέ tennis με στρογγυλά διαμάντια"
+      },
+      "shape": "6 / 5",
+      "photos": [
+        {
+          "file": "photos/round-tennis-1.jpg"
+        },
+        {
+          "file": "photos/round-tennis-2.jpg"
+        },
+        {
+          "file": "photos/round-tennis-3.jpg"
+        },
+        {
+          "file": "photos/round-tennis-4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tennis-bracelets",
+      "kinds": [
+        "Bracelets"
+      ],
+      "caption": {
+        "en": "Diamond tennis bracelets",
+        "el": "Βραχιόλια tennis με διαμάντια"
+      },
+      "shape": "1020 / 680",
+      "photos": [
+        {
+          "file": "photos/tennis-bracelets-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "marquise-halo",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "Marquise-cut halo ring",
+        "el": "Δαχτυλίδι halo με διαμάντι κοπής marquise"
+      },
+      "shape": "880 / 1100",
+      "photos": [
+        {
+          "file": "photos/marquise-halo-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "solitaire-pave",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "Round brilliant solitaire, pavé band",
+        "el": "Μονόπετρο brilliant με pavé διαμάντια"
+      },
+      "shape": "834 / 640",
+      "photos": [
+        {
+          "file": "photos/solitaire-pave-1.jpg"
+        },
+        {
+          "file": "photos/solitaire-pave-2.jpg",
+          "crop": "40% 50%"
+        }
+      ]
+    },
+    {
+      "id": "oval-studs",
+      "kinds": [
+        "Earrings"
+      ],
+      "caption": {
+        "en": "Oval diamond studs",
+        "el": "Σκουλαρίκια με διαμάντια κοπής oval"
+      },
+      "shape": "4 / 5",
+      "photos": [
+        {
+          "file": "photos/oval-studs-1.jpg",
+          "crop": "50% 40%"
+        },
+        {
+          "file": "photos/oval-studs-2.jpg"
+        },
+        {
+          "file": "photos/oval-studs-3.jpg",
+          "crop": "50% 62%"
+        }
+      ]
+    },
+    {
+      "id": "tennis-necklace",
+      "kinds": [
+        "Necklaces"
+      ],
+      "caption": {
+        "en": "Diamond tennis necklace",
+        "el": "Κολιέ tennis με διαμάντια"
+      },
+      "shape": "6 / 5",
+      "photos": [
+        {
+          "file": "photos/tennis-necklace-1.jpg"
+        },
+        {
+          "file": "photos/tennis-necklace-2.jpg"
+        },
+        {
+          "file": "photos/tennis-necklace-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "emerald-eternity",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "Emerald-cut eternity ring",
+        "el": "Ολόβερο με διαμάντια κοπής emerald"
+      },
+      "shape": "528 / 488",
+      "photos": [
+        {
+          "file": "photos/emerald-eternity-1.jpg"
+        },
+        {
+          "file": "photos/emerald-eternity-2.jpg"
+        },
+        {
+          "file": "photos/emerald-eternity-3.jpg"
+        },
+        {
+          "file": "photos/emerald-eternity-4.jpg"
+        },
+        {
+          "file": "photos/emerald-eternity-5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "marquise-cluster",
+      "kinds": [
+        "Earrings"
+      ],
+      "caption": {
+        "en": "Marquise cluster earrings",
+        "el": "Σκουλαρίκια cluster με διαμάντια marquise"
+      },
+      "shape": "6 / 5",
+      "photos": [
+        {
+          "file": "photos/marquise-cluster-1.jpg"
+        },
+        {
+          "file": "photos/marquise-cluster-2.jpg"
+        },
+        {
+          "file": "photos/marquise-cluster-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tennis-set",
+      "kinds": [
+        "Necklaces",
+        "Bracelets"
+      ],
+      "caption": {
+        "en": "Tennis necklace and bracelet set",
+        "el": "Σετ κολιέ και βραχιόλι tennis"
+      },
+      "shape": "1 / 1",
+      "photos": [
+        {
+          "file": "photos/tennis-set-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "marquise-drop",
+      "kinds": [
+        "Earrings"
+      ],
+      "caption": {
+        "en": "Marquise drop earrings",
+        "el": "Κρεμαστά σκουλαρίκια με διαμάντια marquise"
+      },
+      "shape": "1080 / 1349",
+      "photos": [
+        {
+          "file": "photos/marquise-drop-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "graduated",
+      "kinds": [
+        "Necklaces"
+      ],
+      "caption": {
+        "en": "Graduated diamond necklace",
+        "el": "Κολιέ με διαβαθμισμένα διαμάντια"
+      },
+      "shape": "6 / 5",
+      "photos": [
+        {
+          "file": "photos/graduated-1.jpg"
+        },
+        {
+          "file": "photos/graduated-2.jpg"
+        },
+        {
+          "file": "photos/graduated-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "festive",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "Festive diamond ring",
+        "el": "Δαχτυλίδι Festive με διαμάντια"
+      },
+      "shape": "871 / 900",
+      "photos": [
+        {
+          "file": "photos/festive-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "flower-climbers",
+      "kinds": [
+        "Earrings"
+      ],
+      "caption": {
+        "en": "Diamond flower ear climbers",
+        "el": "Σκουλαρίκια ear climber σε σχήμα λουλουδιού"
+      },
+      "shape": "6 / 5",
+      "photos": [
+        {
+          "file": "photos/flower-climbers-1.jpg"
+        },
+        {
+          "file": "photos/flower-climbers-2.jpg"
+        },
+        {
+          "file": "photos/flower-climbers-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pave-circle",
+      "kinds": [
+        "Necklaces"
+      ],
+      "caption": {
+        "en": "Pavé circle pendant",
+        "el": "Μενταγιόν κύκλος με pavé διαμάντια"
+      },
+      "shape": "1080 / 1350",
+      "photos": [
+        {
+          "file": "photos/pave-circle-1.jpg"
+        }
+      ]
+    }
+  ]
+}
