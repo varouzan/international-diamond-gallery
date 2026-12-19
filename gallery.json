@@ -1,30 +1,6 @@
 {
   "pieces": [
     {
-      "id": "pear-studs",
-      "kinds": [
-        "Earrings"
-      ],
-      "caption": {
-        "en": "Pear-shaped diamond studs",
-        "el": "Σκουλαρίκια με διαμάντια κοπής pear"
-      },
-      "shape": "4 / 5",
-      "photos": [
-        {
-          "file": "photos/pear-studs-1.jpg",
-          "crop": "50% 40%"
-        },
-        {
-          "file": "photos/pear-studs-2.jpg"
-        },
-        {
-          "file": "photos/pear-studs-3.jpg",
-          "crop": "50% 62%"
-        }
-      ]
-    },
-    {
       "id": "princess",
       "kinds": [
         "Rings"
@@ -138,6 +114,30 @@
       "photos": [
         {
           "file": "photos/tennis-bracelets-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pear-studs",
+      "kinds": [
+        "Earrings"
+      ],
+      "caption": {
+        "en": "Pear-shaped diamond studs",
+        "el": "Σκουλαρίκια με διαμάντια κοπής pear"
+      },
+      "shape": "4 / 5",
+      "photos": [
+        {
+          "file": "photos/pear-studs-1.jpg",
+          "crop": "50% 40%"
+        },
+        {
+          "file": "photos/pear-studs-2.jpg"
+        },
+        {
+          "file": "photos/pear-studs-3.jpg",
+          "crop": "50% 62%"
         }
       ]
     },
