@@ -1,22 +1,6 @@
 {
   "pieces": [
     {
-      "id": "princess",
-      "kinds": [
-        "Rings"
-      ],
-      "caption": {
-        "en": "Twisted princess cut halo ring",
-        "el": "Στριφτό δαχτυλίδι halo με διαμάντι κοπής princess"
-      },
-      "shape": "880 / 1100",
-      "photos": [
-        {
-          "file": "photos/princess-1.jpg"
-        }
-      ]
-    },
-    {
       "id": "pear-studs",
       "kinds": [
         "Earrings"
@@ -37,6 +21,22 @@
         {
           "file": "photos/pear-studs-3.jpg",
           "crop": "50% 62%"
+        }
+      ]
+    },
+    {
+      "id": "princess",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "Twisted princess cut halo ring",
+        "el": "Στριφτό δαχτυλίδι halo με διαμάντι κοπής princess"
+      },
+      "shape": "880 / 1100",
+      "photos": [
+        {
+          "file": "photos/princess-1.jpg"
         }
       ]
     },
