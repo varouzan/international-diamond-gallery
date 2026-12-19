@@ -1,6 +1,21 @@
 {
   "pieces": [
     {
+      "id": "brilliant-cut-ring-6a9083",
+      "kinds": [
+        "Rings"
+      ],
+      "caption": {
+        "en": "brilliant-cut ring",
+        "el": "δαχτυλίδι με κοπή μπριγιάν"
+      },
+      "photos": [
+        {
+          "file": "photos/brilliant-cut-ring-6a9083-7bdfc3ae00.jpg"
+        }
+      ]
+    },
+    {
       "id": "princess",
       "kinds": [
         "Rings"
